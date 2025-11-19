@@ -1,4 +1,4 @@
-# Norihelys — Minimal Portfolio (Astro)
+# Norihelys — Minimal portfolio
 
 -   Minimal, pastel theme using Astro 5
 -   Multilingual (es/en) with i18n routing
