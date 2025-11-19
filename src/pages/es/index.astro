@@ -1,0 +1,207 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import Nav from "../../components/Nav.astro";
+---
+
+<Layout
+    title="Norihelys — Portafolio"
+    description="Versión con tipografía display y proyectos full‑bleed"
+    lang="es"
+>
+    <Fragment slot="header"><Nav /></Fragment>
+
+    <section id="intro" class="section container--medium text-center">
+        <h1 class="intro-title display-1">Hola, soy Norihelys.</h1>
+        <div class="intro-text">
+            <p class="lead">
+                Trabajo en la intersección de <span class="hl">periodismo</span>,
+                <span class="hl">academia</span>, <span class="hl">sonido</span> y
+                <span class="hl">salud mental</span>. Diseño y produzco historias y espacios de escucha.
+            </p>
+        </div>
+        <div class="intro-cta" style="justify-content:center;">
+            <a class="btn btn-cta btn--lg" href="#contacto">Trabajemos juntas</a>
+            <a class="btn btn-ghost btn--lg" href="/work">Ver proyectos</a>
+        </div>
+    </section>
+
+    <section class="section container--narrow text-center">
+        <div class="grid grid--wide grid-center center">
+            <article class="card card--mini">
+                <h3>Lo que estoy haciendo</h3>
+                <p>
+                    Actualmente trabajo como profesora adjunta en la Universidad del Sagrado Corazón y como editora de pódcast en
+                    <em>La Verdura Hoy</em> y <em>Crimen 101: Entre causas y estrategias</em>.
+                </p>
+            </article>
+            <article class="card card--mini">
+                <h3>Abierta a colaboraciones</h3>
+                <p>
+                    Disponible — presencial o remoto — para nuevos proyectos y para impartir cursos durante el verano y el ciclo
+                    académico 2026–2027.
+                </p>
+            </article>
+            <article class="card card--mini">
+                <h3>Ubicación</h3>
+                <p>Con base en San Juan, Puerto Rico (AST / UTC-4).</p>
+            </article>
+        </div>
+    </section>
+
+    <section class="band--mint">
+        <div class="container container--wide projects-alt">
+            <h2 class="display-2 text-center" style="margin-bottom: var(--space-5)">Proyectos destacados</h2>
+            <div class="projects-grid">
+                <div class="project-card card card--elevated">
+                    <h3>Tesis de maestría: "Cobertura de desastres naturales y efectos en la salud mental de periodistas puertorriqueños"</h3>
+                    <p>
+                        Los desastres naturales son eventos traumáticos que no solo afectan el bienestar emocional y psicológico de las víctimas primarias, sino también de los periodistas que los cubren. Este informe — un estudio pionero en Puerto Rico — describe las experiencias de un grupo de periodistas que desarrollaron síntomas de agotamiento, ansiedad y estrés postraumático a raíz de su cobertura de huracanes y terremotos, los cuales persistieron durante y después del período de reporte.
+                    </p>
+                    <a href="#" class="project-link">Ver tesis</a>
+                </div>
+                <div class="project-card card card--elevated">
+                    <h3>Charla: "El riesgo de ser periodista en un desastre natural"</h3>
+                    <p>
+                        Basada en los hallazgos de mi tesis de maestría, esta charla busca visibilizar la salud mental en el periodismo, abrir conversaciones sobre la cobertura de eventos traumáticos y compartir estrategias de prevención y autocuidado. Es gratuita y está abierta a comunidades académicas y profesionales de medios.
+                    </p>
+                    <a href="#" class="project-link">¿Interesado/a?</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIOS: slider debajo de proyectos -->
+    <section class="section container--narrow testimonials-section">
+        <h2 class="display-2 text-center" style="margin-bottom: var(--space-4)">Testimonios</h2>
+        <div class="testimonial-slider card card--mini" data-testimonial-slider>
+            <button type="button" class="testimonial-nav testimonial-nav--prev" aria-label="Testimonio anterior" data-prev>
+                <span class="triangle triangle-left"></span>
+            </button>
+            <div class="testimonial-track">
+                <article class="testimonial" data-testimonial>
+                    <p class="testimonial-quote">"Tu tesis es muy necesaria y podría ayudar a que organizaciones periodísticas comiencen a priorizar estos temas, sobre todo aquí en el archipiélago, donde vivimos de una crisis a otra. También puede servir como base para promover un programa de servicios terapéuticos para periodistas. Gracias por esta contribución."</p>
+                    <p class="testimonial-meta">— Periodista puertorriqueña, Global Press Journal</p>
+                </article>
+                <article class="testimonial" data-testimonial hidden>
+                    <p class="testimonial-quote">"Mi experiencia trabajando con Norihelys en la edición de pódcast ha sido excelente. Es responsable, cumple los plazos acordados y entrega una edición limpia y de alta calidad. Siempre que tuve preguntas respondió con eficacia y, tras recibir el audio crudo, me ofreció retroalimentación valiosa. Sin duda la recomendaría para otros proyectos."</p>
+                    <p class="testimonial-meta">— Productora y conductora, Construyendo Poder, Proyecto Matria</p>
+                </article>
+                <article class="testimonial" data-testimonial hidden>
+                    <p class="testimonial-quote">"Esta clase ha sido verdaderamente increíble. Nunca pensé que la disfrutaría tanto, pero eso solo fue posible gracias a la profesora. Su pasión, motivación, creatividad y entrega marcaron la diferencia. Será una de las pocas docentes que llevaré conmigo siempre, porque me mostró lo que es el conocimiento verdadero y mi valor como estudiante. En el futuro, si alguna vez me siento perdida, sé que tendré una mentora que siempre estará ahí para mí."</p>
+                    <p class="testimonial-meta">— Estudiante, Escuela de Comunicación Ferré Rangel, Universidad del Sagrado Corazón</p>
+                </article>
+            </div>
+            <button type="button" class="testimonial-nav testimonial-nav--next" aria-label="Siguiente testimonio" data-next>
+                <span class="triangle triangle-right"></span>
+            </button>
+        </div>
+    </section>
+
+    <section id="contacto" class="section container--narrow">
+        <div class="contact-card">
+            <h2 class="display-2" style="margin-bottom: var(--space-4)">
+                ¿Hablamos?
+            </h2>
+            <p class="lead">Cuéntame de tu proyecto y vemos cómo colaborar.</p>
+            <form
+                class="contact-form"
+                name="contacto"
+                method="POST"
+                data-netlify="true"
+            >
+                <input type="hidden" name="form-name" value="contacto" />
+                <div class="grid-2">
+                    <div class="field">
+                        <label for="nombre">Nombre</label>
+                        <input
+                            id="nombre"
+                            name="nombre"
+                            class="input"
+                            placeholder="Tu nombre"
+                            required
+                        />
+                    </div>
+                    <div class="field">
+                        <label for="email">Email</label>
+                        <input
+                            id="email"
+                            type="email"
+                            name="email"
+                            class="input"
+                            placeholder="tucorreo@ejemplo.com"
+                            required
+                        />
+                    </div>
+                </div>
+                <div class="field">
+                    <label for="asunto">Asunto</label>
+                    <input id="asunto" name="asunto" class="input" placeholder="Tema del mensaje" />
+                </div>
+                <div class="field">
+                    <label for="tipo">¿Sobre qué escribes?</label>
+                    <select id="tipo" name="tipo" class="input">
+                        <option value="services">Servicios</option>
+                        <option value="talk">Charla</option>
+                        <option value="collaboration">Colaboración</option>
+                    </select>
+                </div>
+                <div class="field">
+                    <label for="mensaje">Mensaje</label>
+                    <textarea
+                        id="mensaje"
+                        name="mensaje"
+                        class="textarea"
+                        placeholder="Cuéntame brevemente sobre tu proyecto"
+                        required></textarea>
+                </div>
+                <div class="actions">
+                    <button type="submit" class="btn btn-cta btn--lg"
+                        >Enviar</button
+                    >
+                    <span class="hint">o escríbeme a contacto@example.com</span>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <Fragment slot="footer">© {new Date().getFullYear()} Norihelys</Fragment>
+</Layout>
+
+<style>
+    .intro-title { font-weight:700; margin-bottom:12px; }
+    .intro-text p { font-size:1.28em; line-height:1.5; color:var(--ink); margin:0 auto; max-width:700px; }
+    .intro-cta { display:flex; gap:10px; flex-wrap:wrap; margin-top:18px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(260px,300px)); justify-content:center; gap:16px; margin:24px 0; }
+    .grid > .card { max-width:320px; }
+    .projects-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(340px,380px)); gap:28px; justify-content:center; }
+    .testimonial-slider { display:grid; grid-template-columns:auto 1fr auto; align-items:center; gap:12px; max-width:760px; margin:0 auto; }
+    .testimonial-track { overflow:hidden; }
+    .project-card { padding:18px 20px; display:flex; flex-direction:column; gap:10px; border:1px solid color-mix(in oklab,var(--sage) 55%, white); background:var(--card); transition:box-shadow .2s ease; }
+    .project-card:hover { box-shadow:0 6px 24px rgba(0,0,0,.08); }
+    .project-link { margin-top:12px; color:var(--primary); font-weight:600; text-decoration:none; align-self:center; text-align:center; font-size:1em; background:var(--mint); border-radius:999px; padding:8px 22px; border:none; box-shadow:0 2px 8px rgba(0,0,0,.04); transition:background .2s; }
+    .project-link:hover { background:var(--primary); color:#fff; }
+    .testimonial { text-align:left; }
+    .testimonial-quote { font-size:1rem; line-height:1.7; margin-bottom:8px; }
+    .testimonial-meta { font-size:.95rem; color:var(--stone); }
+    .testimonial-nav { background:transparent; border-radius:999px; border:1px solid color-mix(in oklab, var(--sage) 60%, white); width:32px; height:32px; display:inline-flex; align-items:center; justify-content:center; cursor:pointer; color:var(--ink); font-size:1rem; }
+    .testimonial-nav:hover { background:color-mix(in oklab, var(--mint) 70%, white); }
+    .triangle { width:0; height:0; border-top:6px solid transparent; border-bottom:6px solid transparent; }
+    .triangle-left { border-right:8px solid var(--ink); }
+    .triangle-right { border-left:8px solid var(--ink); }
+    .contact-card { max-width:720px; padding:0 28px; text-align:center; background:none; border:0; box-shadow:none; margin:0 auto; }
+    @media (max-width:900px){ .grid { grid-template-columns:1fr;} .projects-grid { grid-template-columns:1fr;} }
+</style>
+
+<script>
+    const slider = document.querySelector('[data-testimonial-slider]');
+    if (slider) {
+        const items = Array.from(slider.querySelectorAll('[data-testimonial]'));
+        let index = 0;
+        const show = (i) => { items.forEach((el, idx) => { el.hidden = idx !== i; }); };
+        const prevBtn = slider.querySelector('[data-prev]');
+        const nextBtn = slider.querySelector('[data-next]');
+        prevBtn?.addEventListener('click', () => { index = (index - 1 + items.length) % items.length; show(index); });
+        nextBtn?.addEventListener('click', () => { index = (index + 1) % items.length; show(index); });
+        show(index);
+    }
+</script>

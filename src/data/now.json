@@ -1,0 +1,30 @@
+{
+	"en": {
+		"title": "Now",
+		"since": "Since August 2025",
+		"paragraphs": [
+			"Since August 2025, I've been embracing a new chapter. I now work full-time as a freelancer on projects connected to academia, podcasting, and journalists' mental health.",
+			"I teach undergraduate courses at the Ferré Rangel School of Communication and the General Studies Unit at the Universidad del Sagrado Corazón. I also edit the podcasts La Verdura de Hoy and Crimen 101: entre causas y estrategias. In addition, I continue sharing the findings of my master's thesis with students and colleagues across the industry.",
+			"As I settle into this new routine, I'm also reconnecting with healthy habits and favorite hobbies, reminding myself that self-care and wellbeing come first. I'm still learning, one day at a time."
+		],
+		"about": {
+			"label": "What is this?",
+			"text": "The Now movement invites people to share what they're doing right now.",
+			"url": "https://nownownow.com/about"
+		}
+	},
+	"es": {
+		"title": "Now",
+		"since": "Desde agosto 2025",
+		"paragraphs": [
+			"Desde agosto de 2025 estoy abrazando una nueva etapa. Ahora trabajo a tiempo completo como freelance en proyectos relacionados con academia, pódcasting y salud mental de periodistas.",
+			"Imparto cursos subgraduados en la Escuela de Comunicación Ferré Rangel y la Unidad de Estudios Generales de la Universidad del Sagrado Corazón. También edito los pódcasts La Verdura Hoy y Crimen 101: entre causas y estrategias. Además, continúo compartiendo los hallazgos de mi tesis de maestría con estudiantes y colegas de la industria.",
+			"Mientras me adapto a esta nueva rutina, también reconecto con hábitos saludables y pasatiempos favoritos, recordándome que el autocuidado y el bienestar van primero. Sigo aprendiendo, un día a la vez."
+		],
+		"about": {
+			"label": "¿Qué es esto?",
+			"text": "El movimiento Now invita a las personas a compartir qué hacen ahora mismo.",
+			"url": "https://nownownow.com/about"
+		}
+	}
+}
